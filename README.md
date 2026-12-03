@@ -381,6 +381,7 @@ Every API in this directory is:
 | **CoinGecko Crypto** | CoinGecko | Crypto prices, Market data | Freemium | Low |
 | **CoinCap Crypto Market** | CoinCap | Real-time crypto prices | Free | Low |
 | **Alchemy Blockchain** | Alchemy | Ethereum, NFT data, Web3 | Freemium | Low |
+| **[Melega Space public API catalogue](https://melega.space/developers)** | Melega Space | Keyless read-only beta catalogue of Web3 data endpoints and access conventions | Free for reasonable non-commercial polling with attribution | Not measured |
 
 ---
 
