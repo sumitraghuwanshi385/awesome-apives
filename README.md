@@ -265,6 +265,7 @@ Every API in this directory is:
 | API | Provider | Best For | Pricing | Latency |
 |-----|----------|----------|---------|---------|
 | **NewsAPI** | NewsAPI | News from 80k+ sources | Freemium | Low |
+| **[FairValid Email Verification](https://fairvalid.com/help/api)** | FairValid | Email verification, async job results, credit balance | Freemium | Not measured |
 | **Hunter Email Verifier** | Hunter | Email verification, Lead data | Freemium | Low |
 | **Notion** | Notion | Database, Content management | Freemium | Low |
 | **DummyJSON** | DummyJSON | Fake data for testing, Prototyping | Free | Low |
